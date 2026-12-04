@@ -1,0 +1,29 @@
+{
+  "source_archives": [
+    {
+      "filename": "BongoScan_AI_CSE465_Final_V2_2.zip",
+      "sha256": "e46e9db21bb3a2416c23cd31cf495eafff4d72c1af7206d62a5bcc16f2a39be8",
+      "manifest_entries_verified": 38,
+      "note": "Source code retained under pipeline/. Original QA files are replaced by a fresh local validation."
+    },
+    {
+      "filename": "BongoScan_AI_STRONG_DEMO_Results_V2_2.zip",
+      "sha256": "455ce91c00c847522435db390c5d6cd8297e36b082e6f445437b204a3c6f2ae8",
+      "manifest_entries_verified": 135,
+      "evidence_scope": "PROVISIONAL_COURSE_DEMONSTRATION",
+      "note": "Metrics and plots copied from the supplied run; no GPU training or inference was rerun during packaging."
+    }
+  ],
+  "packaging_date": "2026-12-04",
+  "training_rerun": false,
+  "source_changes": [
+    {
+      "file": "pipeline/scripts/run_smoke_test.py",
+      "change": "Create the report parent directory before writing."
+    },
+    {
+      "file": "pipeline/scripts/validate_notebook_offline.py",
+      "change": "Create the report parent directory before writing."
+    }
+  ]
+}

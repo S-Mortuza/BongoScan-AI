@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "reason": "complete 66-row DEMO aggregate and 264-row per-class bundle",
+  "run_mode": "DEMO",
+  "evidence_scope": "PROVISIONAL_COURSE_DEMONSTRATION",
+  "publication_eligible": false,
+  "generated_utc": "2026-08-24T13:38:49.379112+00:00",
+  "aggregate_rows": 66,
+  "per_class_rows": 264,
+  "required_aggregate_rows": 66,
+  "required_per_class_rows": 264,
+  "metrics_file": "metrics_demo_clean_noisy.csv",
+  "per_class_file": "per_class_ap_demo.csv"
+}

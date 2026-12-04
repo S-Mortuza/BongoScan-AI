@@ -1,0 +1,93 @@
+project:
+  name: BongoScan AI
+  version: Final V2.2
+  title: Robust Bangla Document Layout Analysis for Noisy Mobile-Captured Documents
+  course: CSE465.2 - Pattern Recognition and Neural Network
+  supervisor: Dr. Mohammad Ashrafuzzaman Khan [AzK]
+  team:
+    - name: Sayeed Mortuza
+      id: "2311448042"
+    - name: Md. Abu Sufian Protik
+      id: "2312234042"
+    - name: Md Ahnaf Zaman
+      id: "2011043042"
+
+reproducibility:
+  seed: 42
+  persistent_state: true
+  checkpoint_sha256_validation: true
+  strict_full_result_gate: true
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+strong_demo:
+  maximum_images: 600
+  epochs_per_experiment: 10
+  all_noise_severities: true
+  identical_clean_noisy_test_population: true
+  publication_eligible: false
+
+claim_evidence_gate:
+  scope: controlled_synthetic_mobile_corruption
+  maximum_clean_map50_drop: 0.03
+  minimum_e3_noisy_condition_wins: 11
+  total_noisy_conditions: 21
+
+dataset:
+  kaggle_slug: reasat/badlad-train
+  classes:
+    0: text-box
+    1: paragraph
+    2: image
+    3: table
+
+training:
+  image_size: 640
+  default_batch: 8
+  minimum_batch: 1
+  patience: 20
+  device: auto
+  seed: 42
+  deterministic: true
+  workers: 2
+  amp: true
+  save_period: 5
+  built_in_geometric_augmentation: false
+  experiments:
+    E1:
+      model: yolov8n.pt
+      epochs_demo: 10
+      epochs_full: 50
+      robust_training: false
+    E2:
+      model: yolov8s.pt
+      epochs_demo: 10
+      epochs_full: 80
+      robust_training: false
+    E3:
+      model: yolov8s.pt
+      epochs_demo: 10
+      epochs_full: 80
+      robust_training: true
+
+noise:
+  types:
+    - gaussian_blur
+    - motion_blur
+    - low_light
+    - shadow
+    - rotation
+    - perspective
+    - jpeg
+  severities:
+    - mild
+    - medium
+    - strong
+  min_visibility: 0.25
+  robust_storage:
+    max_long_edge: 960
+    jpeg_quality: 82
+    max_augmented_gib: 12
+    resumable_generation: true

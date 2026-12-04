@@ -1,0 +1,34 @@
+{
+  "scope": "PROVISIONAL_DEMO",
+  "ultralytics": "8.4.127",
+  "recorded_torch": "2.10.0+cu128",
+  "checkpoints": [
+    {
+      "experiment": "E1",
+      "filename": "models/E1_yolov8n_clean_demo.pt",
+      "bytes": 6224746,
+      "sha256": "aac5614c9e5582cf9255e19335d76903c22fb296a90af5e3fd4ff450940d1fd9",
+      "run_mode": "DEMO",
+      "epochs": 10,
+      "source_member": "BongoScan_AI_STRONG_DEMO_Results_V2_2/runs/E1_yolov8n_clean_demo/weights/best.pt"
+    },
+    {
+      "experiment": "E2",
+      "filename": "models/E2_yolov8s_clean_demo.pt",
+      "bytes": 22494890,
+      "sha256": "c45eb99de018f1a96408122bb26b7c469249076bbc142ca10e6fa7403cf6c16f",
+      "run_mode": "DEMO",
+      "epochs": 10,
+      "source_member": "BongoScan_AI_STRONG_DEMO_Results_V2_2/runs/E2_yolov8s_clean_demo/weights/best.pt"
+    },
+    {
+      "experiment": "E3",
+      "filename": "models/E3_yolov8s_robust_demo.pt",
+      "bytes": 22494890,
+      "sha256": "f12a02a566f75b9fd01f472fc0fd977a2729a75abcf29cc334196703cdcc1df4",
+      "run_mode": "DEMO",
+      "epochs": 10,
+      "source_member": "BongoScan_AI_STRONG_DEMO_Results_V2_2/runs/E3_yolov8s_robust_demo/weights/best.pt"
+    }
+  ]
+}

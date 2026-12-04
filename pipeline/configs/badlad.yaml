@@ -1,0 +1,11 @@
+# Rewritten automatically with an absolute path after dataset preparation.
+path: data/processed
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: text-box
+  1: paragraph
+  2: image
+  3: table
+

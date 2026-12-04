@@ -1,0 +1,37 @@
+{
+  "run_mode": "DEMO",
+  "publication_eligible": false,
+  "aggregate_rows": 66,
+  "per_class_rows": 264,
+  "models": {
+    "E1": {
+      "clean_map50": 0.4436648702556933,
+      "clean_map50_95": 0.30062166665963186,
+      "mean_noisy_map50": 0.4413383144539357,
+      "mean_degradation_percent": 0.5243948659754719,
+      "checkpoint_sha256": "aac5614c9e5582cf9255e19335d76903c22fb296a90af5e3fd4ff450940d1fd9"
+    },
+    "E2": {
+      "clean_map50": 0.5552492396461333,
+      "clean_map50_95": 0.35467388386185833,
+      "mean_noisy_map50": 0.5024590622963102,
+      "mean_degradation_percent": 9.50747404597381,
+      "checkpoint_sha256": "c45eb99de018f1a96408122bb26b7c469249076bbc142ca10e6fa7403cf6c16f"
+    },
+    "E3": {
+      "clean_map50": 0.4880766579544068,
+      "clean_map50_95": 0.340917749425145,
+      "mean_noisy_map50": 0.48183909038569184,
+      "mean_degradation_percent": 1.2779893213613966,
+      "checkpoint_sha256": "f12a02a566f75b9fd01f472fc0fd977a2729a75abcf29cc334196703cdcc1df4"
+    }
+  },
+  "e3_noisy_condition_wins": 6,
+  "criteria_recomputed_for_demo": {
+    "higher_mean_noisy_map50": false,
+    "lower_mean_degradation": true,
+    "at_least_11_of_21_condition_wins": false,
+    "clean_map50_drop_at_most_0_03": false
+  },
+  "demo_claim_verdict": "not_supported"
+}

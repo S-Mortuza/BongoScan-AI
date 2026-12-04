@@ -1,0 +1,2 @@
+# Original experiment dependency pins are kept in one place.
+-r pipeline/requirements.txt
