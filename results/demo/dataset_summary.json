@@ -1,0 +1,19 @@
+{
+  "images": 20365,
+  "annotations": 425101,
+  "source_categories": {
+    "0": "paragraph",
+    "1": "text_box",
+    "2": "image",
+    "3": "table"
+  },
+  "objects_by_source_category": {
+    "image": 10297,
+    "paragraph": 209583,
+    "table": 1355,
+    "text_box": 203866
+  },
+  "images_by_domain": {
+    "unspecified": 20365
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "notebook": "BongoScan_AI_End_to_End_Colab_Kaggle_V2_2.ipynb",
+  "executed_code_cells": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29
+  ],
+  "offline_smoke": true,
+  "code_only_scope": true,
+  "zip_traversal_guard": "passed",
+  "final_packaging_skipped": true
+}

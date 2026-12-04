@@ -1,0 +1,29 @@
+{
+  "train": {
+    "images": 419,
+    "images_containing_class": {
+      "text-box": 406,
+      "paragraph": 394,
+      "image": 97,
+      "table": 24
+    }
+  },
+  "val": {
+    "images": 89,
+    "images_containing_class": {
+      "text-box": 84,
+      "paragraph": 82,
+      "image": 19,
+      "table": 3
+    }
+  },
+  "test": {
+    "images": 91,
+    "images_containing_class": {
+      "text-box": 88,
+      "paragraph": 86,
+      "image": 27,
+      "table": 2
+    }
+  }
+}

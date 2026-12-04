@@ -1,0 +1,144 @@
+{
+  "run_mode": "DEMO",
+  "verified_experiments": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "issues": [],
+  "records": [
+    {
+      "spec": {
+        "experiment_id": "E1",
+        "model": "yolov8n.pt",
+        "epochs": 10,
+        "robust_training": false,
+        "description": "YOLOv8n clean baseline"
+      },
+      "run_mode": "DEMO",
+      "training_signature": {
+        "spec": {
+          "experiment_id": "E1",
+          "model": "yolov8n.pt",
+          "epochs": 10,
+          "robust_training": false,
+          "description": "YOLOv8n clean baseline"
+        },
+        "model_fingerprint": {
+          "kind": "ultralytics_model_id",
+          "value": "yolov8n.pt"
+        },
+        "dataset_fingerprint": "d8f5d4a44fb5afd8d15734399faacbb278ee45cbd788001a33335feb5f292eff",
+        "ultralytics_version": "8.4.127",
+        "torch_version": "2.10.0+cu128",
+        "image_size": 640,
+        "requested_batch": 8,
+        "minimum_batch": 1,
+        "patience": 20,
+        "seed": 42
+      },
+      "model_source": "/kaggle/working/BongoScan_AI_Final_V2_2/yolov8n.pt",
+      "data_yaml": "/kaggle/working/BongoScan_AI_Local_V2/data/demo/processed/data.yaml",
+      "run_dir": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E1_yolov8n_clean_demo",
+      "best_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E1_yolov8n_clean_demo/weights/best.pt",
+      "best_checkpoint_sha256": "aac5614c9e5582cf9255e19335d76903c22fb296a90af5e3fd4ff450940d1fd9",
+      "last_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E1_yolov8n_clean_demo/weights/last.pt",
+      "batch": 8,
+      "device": "0",
+      "status": "completed",
+      "results_type": "DetMetrics",
+      "attempts": [],
+      "updated_utc": "2026-08-24T12:29:00.857598+00:00",
+      "verified_completed_run": true
+    },
+    {
+      "spec": {
+        "experiment_id": "E2",
+        "model": "yolov8s.pt",
+        "epochs": 10,
+        "robust_training": false,
+        "description": "YOLOv8s clean baseline"
+      },
+      "run_mode": "DEMO",
+      "training_signature": {
+        "spec": {
+          "experiment_id": "E2",
+          "model": "yolov8s.pt",
+          "epochs": 10,
+          "robust_training": false,
+          "description": "YOLOv8s clean baseline"
+        },
+        "model_fingerprint": {
+          "kind": "ultralytics_model_id",
+          "value": "yolov8s.pt"
+        },
+        "dataset_fingerprint": "d8f5d4a44fb5afd8d15734399faacbb278ee45cbd788001a33335feb5f292eff",
+        "ultralytics_version": "8.4.127",
+        "torch_version": "2.10.0+cu128",
+        "image_size": 640,
+        "requested_batch": 8,
+        "minimum_batch": 1,
+        "patience": 20,
+        "seed": 42
+      },
+      "model_source": "/kaggle/working/BongoScan_AI_Final_V2_2/yolov8s.pt",
+      "data_yaml": "/kaggle/working/BongoScan_AI_Local_V2/data/demo/processed/data.yaml",
+      "run_dir": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E2_yolov8s_clean_demo",
+      "best_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E2_yolov8s_clean_demo/weights/best.pt",
+      "best_checkpoint_sha256": "c45eb99de018f1a96408122bb26b7c469249076bbc142ca10e6fa7403cf6c16f",
+      "last_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E2_yolov8s_clean_demo/weights/last.pt",
+      "batch": 8,
+      "device": "0",
+      "status": "completed",
+      "results_type": "DetMetrics",
+      "attempts": [],
+      "updated_utc": "2026-08-24T12:31:49.043710+00:00",
+      "verified_completed_run": true
+    },
+    {
+      "spec": {
+        "experiment_id": "E3",
+        "model": "yolov8s.pt",
+        "epochs": 10,
+        "robust_training": true,
+        "description": "YOLOv8s mobile-noise robust model"
+      },
+      "run_mode": "DEMO",
+      "training_signature": {
+        "spec": {
+          "experiment_id": "E3",
+          "model": "yolov8s.pt",
+          "epochs": 10,
+          "robust_training": true,
+          "description": "YOLOv8s mobile-noise robust model"
+        },
+        "model_fingerprint": {
+          "kind": "ultralytics_model_id",
+          "value": "yolov8s.pt"
+        },
+        "dataset_fingerprint": "594ddcd057aa831a41410f35a211f11b8f414a3eed8b107b948b18f4c29ef1af",
+        "ultralytics_version": "8.4.127",
+        "torch_version": "2.10.0+cu128",
+        "image_size": 640,
+        "requested_batch": 8,
+        "minimum_batch": 1,
+        "patience": 20,
+        "seed": 42
+      },
+      "model_source": "/kaggle/working/BongoScan_AI_Final_V2_2/yolov8s.pt",
+      "data_yaml": "/kaggle/working/BongoScan_AI_Local_V2/data/demo/robust_compact_v2_2/data.yaml",
+      "run_dir": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E3_yolov8s_robust_demo",
+      "best_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E3_yolov8s_robust_demo/weights/best.pt",
+      "best_checkpoint_sha256": "f12a02a566f75b9fd01f472fc0fd977a2729a75abcf29cc334196703cdcc1df4",
+      "last_checkpoint": "/kaggle/working/BongoScan_AI_Runtime_V2/runs/demo/bongoscan/E3_yolov8s_robust_demo/weights/last.pt",
+      "batch": 8,
+      "device": "0",
+      "status": "completed",
+      "results_type": "DetMetrics",
+      "attempts": [],
+      "updated_utc": "2026-08-24T12:35:26.515946+00:00",
+      "verified_completed_run": true
+    }
+  ],
+  "updated_utc": "2026-08-24T12:35:26.986714+00:00"
+}

@@ -1,0 +1,2 @@
+"""BongoScan AI test package."""
+
